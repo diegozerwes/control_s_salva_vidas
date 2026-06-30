@@ -100,7 +100,6 @@
     padding: 28px 28px 24px;
     border-left: 4px solid var(--case-color, var(--accent));
   }
-
   .case-icon {
     width: 50px; height: 50px;
     border-radius: 12px;
@@ -110,7 +109,6 @@
     flex-shrink: 0;
     background: color-mix(in srgb, var(--case-color, var(--accent)) 15%, transparent);
   }
-
   .case-type {
     font-family: 'DM Mono', monospace;
     font-size: 10px;
@@ -121,7 +119,6 @@
   }
   .case-title { font-size: 20px; font-weight: 700; }
 
-  /* accordion */
   .case-accordion-btn {
     width: 100%;
     background: var(--surface2);
@@ -166,7 +163,6 @@
     border: 1px solid var(--border);
     border-radius: 10px;
     padding: 16px;
-    font-size: 13.5px;
   }
   .info-box .info-label {
     font-family: 'DM Mono', monospace;
@@ -183,7 +179,6 @@
     border: 1px solid color-mix(in srgb, var(--warn) 40%, var(--border));
     border-radius: 10px;
     padding: 14px 16px;
-    font-size: 13.5px;
     margin-top: 20px;
   }
   .risk-box strong {
@@ -202,7 +197,6 @@
     border: 1px solid color-mix(in srgb, var(--accent3) 30%, var(--border));
     border-radius: 10px;
     padding: 14px 16px;
-    font-size: 13.5px;
     margin-top: 12px;
   }
   .protect-box strong {
@@ -216,8 +210,7 @@
   }
   .protect-box ul {
     list-style: none;
-    padding: 0;
-    margin: 0;
+    padding: 0; margin: 0;
     display: flex;
     flex-direction: column;
     gap: 6px;
@@ -230,277 +223,27 @@
   }
   .protect-box ul li::before { content: '→'; color: var(--accent3); flex-shrink: 0; }
 
-  .case-summary {
-    font-size: 14.5px;
-    color: #b8bdd8;
-    padding: 0 0 0;
-    border-left: 4px solid var(--case-color, var(--accent));
-    padding: 0 28px 0;
-  }
-  .case-summary-inner { padding: 20px 0 0; }
-
-  /* ── EXERCISES ── */
-  .exercises-section {
-    padding: 72px 0;
-    border-top: 1px solid var(--border);
-  }
-
-  .exercise-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--card-radius);
-    margin-bottom: 24px;
-    overflow: hidden;
-  }
-
-  .exercise-header {
-    padding: 22px 28px;
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    cursor: pointer;
-    user-select: none;
-    transition: background 0.15s;
-    border-bottom: 1px solid transparent;
-  }
-  .exercise-header:hover { background: var(--surface2); }
-  .exercise-card.ex-open .exercise-header { border-bottom-color: var(--border); }
-
-  .ex-num {
-    width: 40px; height: 40px;
-    border-radius: 50%;
-    color: #0d0f1a;
-    font-weight: 700;
-    font-size: 16px;
-    display: grid;
-    place-items: center;
-    flex-shrink: 0;
-  }
-  .ex-title { font-size: 17px; font-weight: 700; flex: 1; }
-  .ex-status { font-size: 12px; color: var(--muted); font-family: 'DM Mono', monospace; }
-  .ex-toggle { font-size: 18px; color: var(--muted); transition: transform 0.25s; }
-  .exercise-card.ex-open .ex-toggle { transform: rotate(180deg); }
-
-  .exercise-body { display: none; padding: 28px; }
-  .exercise-card.ex-open .exercise-body { display: block; }
-
-  .scenario-box {
-    background: var(--surface2);
-    border-left: 3px solid var(--accent2);
-    border-radius: 0 10px 10px 0;
-    padding: 18px 20px;
-    margin-bottom: 28px;
-    font-size: 14px;
-    color: #c0c5e0;
-    line-height: 1.7;
-  }
-
-  /* question blocks */
-  .q-block { margin-bottom: 28px; }
-  .q-block:last-child { margin-bottom: 0; }
-
-  .q-label {
-    font-size: 14px;
-    font-weight: 700;
-    color: var(--text);
-    margin-bottom: 6px;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    flex-wrap: wrap;
-  }
-  .q-badge {
-    font-family: 'DM Mono', monospace;
-    font-size: 9px;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    padding: 3px 9px;
-    border-radius: 999px;
-  }
-  .badge-mc { background: color-mix(in srgb, var(--accent2) 20%, transparent); color: var(--accent2); }
-  .badge-tx { background: color-mix(in srgb, var(--warn) 20%, transparent); color: var(--warn); }
-
-  /* multiple choice */
-  .options-grid { display: grid; gap: 9px; margin-top: 10px; }
-  .option-btn {
-    background: var(--surface2);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 12px 16px;
-    text-align: left;
-    color: var(--text);
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 13.5px;
-    cursor: pointer;
-    transition: all 0.15s;
-    line-height: 1.45;
-  }
-  .option-btn:hover:not(:disabled) {
-    border-color: var(--accent2);
-    background: color-mix(in srgb, var(--accent2) 10%, var(--surface2));
-  }
-  .option-btn.correct { border-color: var(--accent3); background: color-mix(in srgb, var(--accent3) 12%, var(--surface2)); color: var(--accent3); }
-  .option-btn.wrong   { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, var(--surface2)); color: #ff9090; opacity: 0.75; }
-  .option-btn:disabled { cursor: default; }
-
-  .mc-feedback {
-    margin-top: 10px;
-    padding: 12px 16px;
-    border-radius: 10px;
-    font-size: 13.5px;
-    line-height: 1.5;
-    display: none;
-  }
-  .mc-feedback.show { display: block; }
-  .mc-feedback.ok  { background: color-mix(in srgb, var(--accent3) 12%, transparent); border: 1px solid var(--accent3); color: var(--accent3); }
-  .mc-feedback.err { background: color-mix(in srgb, var(--accent) 10%, transparent);  border: 1px solid var(--accent); color: #ff9090; }
-  .retry-btn {
-    margin-top: 8px;
-    background: none;
-    border: 1px solid var(--border);
-    color: var(--muted);
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 12px;
-    padding: 5px 13px;
-    border-radius: 8px;
-    cursor: pointer;
-    transition: all 0.15s;
-  }
-  .retry-btn:hover { border-color: var(--accent2); color: var(--accent2); }
-
-  /* open text */
-  .open-hint {
-    font-size: 12.5px;
-    color: var(--muted);
-    margin-bottom: 8px;
-    font-style: italic;
-  }
-  .open-textarea {
-    width: 100%;
-    min-height: 100px;
-    background: var(--surface2);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 14px 16px;
-    color: var(--text);
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 13.5px;
-    line-height: 1.55;
-    resize: vertical;
-    transition: border-color 0.15s;
-    margin-top: 8px;
-  }
-  .open-textarea:focus { outline: none; border-color: var(--accent2); }
-  .open-textarea::placeholder { color: var(--muted); }
-
-  .save-btn {
-    margin-top: 10px;
-    background: color-mix(in srgb, var(--accent2) 20%, transparent);
-    border: 1px solid var(--accent2);
-    color: var(--accent2);
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 13px;
-    font-weight: 600;
-    padding: 8px 20px;
-    border-radius: 8px;
-    cursor: pointer;
-    transition: all 0.15s;
-  }
-  .save-btn:hover { background: color-mix(in srgb, var(--accent2) 30%, transparent); }
-  .save-btn.saved { background: color-mix(in srgb, var(--accent3) 15%, transparent); border-color: var(--accent3); color: var(--accent3); }
-
-  .ref-answer {
-    margin-top: 12px;
-    background: var(--surface2);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    overflow: hidden;
-    display: none;
-  }
-  .ref-answer.show { display: block; }
-  .ref-toggle {
-    width: 100%;
-    background: none;
-    border: none;
-    color: var(--muted);
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 12.5px;
-    padding: 10px 14px;
-    text-align: left;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    transition: color 0.15s;
-  }
-  .ref-toggle:hover { color: var(--text); }
-  .ref-toggle .arr2 { margin-left: auto; transition: transform 0.2s; font-size: 12px; }
-  .ref-open .arr2 { transform: rotate(180deg); }
-  .ref-content {
-    display: none;
-    padding: 12px 14px;
-    border-top: 1px solid var(--border);
-    font-size: 13px;
-    color: #b0b5d0;
-    line-height: 1.6;
-  }
-  .ref-open .ref-content { display: block; }
-
-  /* progress bar */
-  .progress-bar-wrap {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 16px 20px;
-    margin-bottom: 36px;
-    display: flex;
-    align-items: center;
-    gap: 16px;
-  }
-  .progress-label { font-size: 13px; color: var(--muted); white-space: nowrap; }
-  .progress-track {
-    flex: 1;
-    height: 6px;
-    background: var(--border);
-    border-radius: 999px;
-    overflow: hidden;
-  }
-  .progress-fill {
-    height: 100%;
-    background: var(--accent2);
-    border-radius: 999px;
-    width: 0%;
-    transition: width 0.4s ease;
-  }
-  .progress-count { font-family: 'DM Mono', monospace; font-size: 13px; white-space: nowrap; }
-
-  /* divider */
-  .divider {
-    border: none;
-    border-top: 1px solid var(--border);
-    margin: 36px 0;
-  }
+  .case-summary { border-left: 4px solid var(--case-color, var(--accent)); }
+  .case-summary-inner { padding: 20px 28px 0; }
+  .case-summary-inner p { font-size: 14.5px; color: #b8bdd8; margin-bottom: 0; }
 
   /* ── FORMS SECTION ── */
   .forms-section {
     padding: 72px 0;
     border-top: 1px solid var(--border);
   }
-
   .forms-intro {
     font-size: 14.5px;
     color: #b8bdd8;
     max-width: 620px;
     margin-bottom: 32px;
   }
-
   .forms-wrapper {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--card-radius);
     overflow: hidden;
   }
-
   .forms-wrapper iframe {
     display: block;
     width: 100%;
@@ -508,7 +251,7 @@
     border: none;
   }
 
-  /* footer */
+  /* ── FOOTER ── */
   footer {
     text-align: center;
     padding: 48px 24px;
@@ -518,28 +261,27 @@
   }
 
   @media (max-width: 600px) {
-    .case-top, .case-body, .case-summary { padding-left: 20px; padding-right: 20px; }
-    .exercise-body { padding: 20px; }
-    .exercise-header { padding: 18px 20px; }
+    .case-top, .case-body { padding-left: 20px; padding-right: 20px; }
+    .case-summary-inner { padding: 16px 20px 0; }
   }
 </style>
 </head>
 <body>
 
-<!-- ═══════════════════════════════════ HERO ═══════════════════════════════════ -->
+<!-- ═══════════ HERO ═══════════ -->
 <div class="hero">
   <div class="hero-tag">⚠ Segurança Digital · Aula</div>
   <h1>O que acontece quando você <span>não salva direito</span>?</h1>
-  <p>Conheça casos reais de perda de dados — com contexto, impacto e lições — e depois teste o que aprendeu.</p>
+  <p>Conheça casos reais de perda de dados — com contexto, impacto e lições práticas de como se proteger.</p>
 </div>
 
-<!-- ═══════════════════════════════════ CASES ═══════════════════════════════════ -->
+<!-- ═══════════ CASOS ═══════════ -->
 <div class="cases-section">
   <div class="container">
     <div class="section-label">Casos Reais</div>
     <div class="section-title">4 histórias, 4 riscos diferentes</div>
 
-    <!-- ── CASO 1: TOY STORY 2 ── -->
+    <!-- CASO 1 -->
     <div class="case-card" id="case1">
       <div class="case-top" style="--case-color:#ff5c5c">
         <div class="case-icon" style="--case-color:#ff5c5c">🎬</div>
@@ -548,33 +290,29 @@
           <div class="case-title">O Sumiço do Toy Story 2 — Pixar, 1998</div>
         </div>
       </div>
-
-      <!-- resumo sempre visível -->
       <div class="case-summary" style="--case-color:#ff5c5c">
         <div class="case-summary-inner">
-          <p style="font-size:14.5px;color:#b8bdd8;margin-bottom:0">Em 1998, durante a produção do <strong>Toy Story 2</strong>, um funcionário executou um comando de rotina no servidor. Sem perceber, esse comando começou a deletar os arquivos do filme. Em poucos minutos, <strong>cerca de 90% da produção foi apagada</strong> — personagens, cenas, texturas, animações. O que salvou o projeto foi pura sorte: uma diretora técnica que havia acabado de ter um bebê trabalhava de casa e tinha uma cópia pessoal em seu computador.</p>
+          <p>Em 1998, durante a produção do <strong>Toy Story 2</strong>, um funcionário executou um comando de rotina no servidor. Sem perceber, esse comando começou a deletar os arquivos do filme. Em poucos minutos, <strong>cerca de 90% da produção foi apagada</strong> — personagens, cenas, texturas, animações. O que salvou o projeto foi pura sorte: uma diretora técnica que havia acabado de ter um bebê trabalhava de casa e tinha uma cópia pessoal em seu computador.</p>
         </div>
       </div>
-
       <button class="case-accordion-btn" onclick="toggleCase('case1')">
         <span>Ver contexto completo, impacto e como se proteger</span>
         <span class="arr">▼</span>
       </button>
-
       <div class="case-body" style="--case-color:#ff5c5c">
         <div class="case-grid">
           <div class="info-box">
             <div class="info-label">📅 Contexto histórico</div>
-            <p>O Toy Story 2 estava sendo desenvolvido como um lançamento direto para vídeo (não para cinemas), o que reduzia a prioridade de infraestrutura. O time tinha prazos apertados e o comando executado era parte de um processo automatizado de limpeza de arquivos temporários — que, por um erro de configuração, também apagou os definitivos. A Pixar era considerada uma das empresas mais avançadas tecnologicamente no setor, o que mostra que nenhuma organização está imune.</p>
+            <p>O Toy Story 2 estava sendo desenvolvido como lançamento direto para vídeo, o que reduzia a prioridade de infraestrutura. O comando executado era parte de um processo automatizado de limpeza de arquivos temporários — que, por erro de configuração, também apagou os definitivos. A Pixar era considerada uma das empresas mais avançadas tecnologicamente no setor, o que mostra que nenhuma organização está imune.</p>
           </div>
           <div class="info-box">
             <div class="info-label">💸 Impacto real</div>
-            <p>O filme tinha <strong>anos de trabalho</strong> de centenas de artistas e técnicos. Recriar tudo do zero custaria dezenas de milhões de dólares e tornaria impossível cumprir o prazo de lançamento. O arquivo salvo em casa — que estava desatualizado em semanas — foi pacientemente restaurado e o filme chegou aos cinemas em 1999, tornando-se um dos maiores sucessos de animação da época, com mais de <strong>US$ 485 milhões</strong> arrecadados.</p>
+            <p>O filme tinha <strong>anos de trabalho</strong> de centenas de artistas e técnicos. Recriar tudo do zero custaria dezenas de milhões de dólares. O arquivo salvo em casa foi restaurado pacientemente e o filme chegou aos cinemas em 1999, tornando-se um dos maiores sucessos de animação da época, com mais de <strong>US$ 485 milhões</strong> arrecadados.</p>
           </div>
         </div>
         <div class="risk-box">
           <strong>⚡ Risco identificado</strong>
-          <p>Armazenamento em local único sem redundância verificada. O sistema de backup havia falhado dias antes — e ninguém havia testado se os backups estavam funcionando de fato. Ter um backup que você não verifica é quase o mesmo que não ter backup.</p>
+          <p>Armazenamento em local único sem redundância verificada. O sistema de backup havia falhado dias antes — e ninguém havia testado se funcionava. Ter um backup que você não verifica é quase o mesmo que não ter backup.</p>
         </div>
         <div class="protect-box">
           <strong>✓ Como se proteger</strong>
@@ -588,7 +326,7 @@
       </div>
     </div>
 
-    <!-- ── CASO 2: HD NO ATERRO ── -->
+    <!-- CASO 2 -->
     <div class="case-card" id="case2">
       <div class="case-top" style="--case-color:#ffb55c">
         <div class="case-icon" style="--case-color:#ffb55c">💾</div>
@@ -597,23 +335,20 @@
           <div class="case-title">O HD no Aterro Sanitário — James Howells, 2013</div>
         </div>
       </div>
-
       <div class="case-summary" style="--case-color:#ffb55c">
         <div class="case-summary-inner">
-          <p style="font-size:14.5px;color:#b8bdd8;margin-bottom:0">Em 2013, o britânico James Howells limpou sua escrivaninha e jogou fora um disco rígido antigo que parecia danificado. Ele percebeu depois que aquele HD continha a <strong>chave privada de uma carteira com 8.000 Bitcoins</strong>. O disco está enterrado no aterro sanitário de Newport, País de Gales. Hoje, esse montante equivale a <strong>centenas de milhões de dólares</strong>.</p>
+          <p>Em 2013, o britânico James Howells limpou sua escrivaninha e jogou fora um disco rígido antigo que parecia danificado. Ele percebeu depois que aquele HD continha a <strong>chave privada de uma carteira com 8.000 Bitcoins</strong>. O disco está enterrado no aterro sanitário de Newport, País de Gales. Hoje, esse montante equivale a <strong>centenas de milhões de dólares</strong>.</p>
         </div>
       </div>
-
       <button class="case-accordion-btn" onclick="toggleCase('case2')">
         <span>Ver contexto completo, impacto e como se proteger</span>
         <span class="arr">▼</span>
       </button>
-
       <div class="case-body" style="--case-color:#ffb55c">
         <div class="case-grid">
           <div class="info-box">
             <div class="info-label">📅 Contexto histórico</div>
-            <p>Em 2009 e 2010, quando Howells minerou os Bitcoins, a moeda digital praticamente não tinha valor — uma pizza chegou a ser comprada por 10.000 BTC nessa época. Ele guardou os arquivos em um HD que eventualmente parou de funcionar e ficou em uma gaveta por anos. Em 2013, com o Bitcoin disparando em valor, ele lembrou do HD, mas já era tarde: o disco estava no aterro há meses. Desde então, tenta negociar com a prefeitura de Newport para escavar o local, até hoje sem sucesso.</p>
+            <p>Em 2009 e 2010, quando Howells minerou os Bitcoins, a moeda praticamente não tinha valor — uma pizza chegou a ser comprada por 10.000 BTC nessa época. Ele guardou os arquivos em um HD que parou de funcionar e ficou em uma gaveta por anos. Em 2013, com o Bitcoin disparando, ele lembrou do HD, mas já era tarde: o disco estava no aterro há meses. Desde então, tenta negociar com a prefeitura de Newport para escavar o local, até hoje sem sucesso.</p>
           </div>
           <div class="info-box">
             <div class="info-label">💸 Impacto real</div>
@@ -628,7 +363,7 @@
           <strong>✓ Como se proteger</strong>
           <ul>
             <li>Antes de descartar qualquer mídia física, conecte-a e liste o conteúdo — mesmo que pareça quebrada, tente em outro computador.</li>
-            <li>Faça um inventário de dispositivos de armazenamento: etiquete HDs, pen drives e cartões com uma descrição do que contêm.</li>
+            <li>Faça um inventário de dispositivos: etiquete HDs, pen drives e cartões com uma descrição do que contêm.</li>
             <li>Para arquivos com valor financeiro ou sentimental, mantenha cópia na nuvem com acesso protegido por senha e autenticação em dois fatores.</li>
             <li>Ao descartar HDs com dados sensíveis, destrua fisicamente o disco ou use software de apagamento seguro.</li>
           </ul>
@@ -636,7 +371,7 @@
       </div>
     </div>
 
-    <!-- ── CASO 3: HOSPITAL / RANSOMWARE ── -->
+    <!-- CASO 3 -->
     <div class="case-card" id="case3">
       <div class="case-top" style="--case-color:#c45cff">
         <div class="case-icon" style="--case-color:#c45cff">🏥</div>
@@ -645,27 +380,24 @@
           <div class="case-title">O Sequestro do Hospital — WannaCry, 2017</div>
         </div>
       </div>
-
       <div class="case-summary" style="--case-color:#c45cff">
         <div class="case-summary-inner">
-          <p style="font-size:14.5px;color:#b8bdd8;margin-bottom:0">Em maio de 2017, o vírus <strong>WannaCry</strong> se espalhou pelo mundo e infectou hospitais, empresas e governos em mais de 150 países. O ataque "trancava" todos os arquivos dos computadores com criptografia e exibia uma mensagem exigindo pagamento em Bitcoin para devolver o acesso. Hospitais ficaram sem acesso a prontuários, exames e agendamentos — <strong>cirurgias foram canceladas e vidas ficaram em risco</strong>.</p>
+          <p>Em maio de 2017, o vírus <strong>WannaCry</strong> se espalhou pelo mundo e infectou hospitais, empresas e governos em mais de 150 países. O ataque "trancava" todos os arquivos dos computadores com criptografia e exibia uma mensagem exigindo pagamento em Bitcoin para devolver o acesso. Hospitais ficaram sem acesso a prontuários, exames e agendamentos — <strong>cirurgias foram canceladas e vidas ficaram em risco</strong>.</p>
         </div>
       </div>
-
       <button class="case-accordion-btn" onclick="toggleCase('case3')">
         <span>Ver contexto completo, impacto e como se proteger</span>
         <span class="arr">▼</span>
       </button>
-
       <div class="case-body" style="--case-color:#c45cff">
         <div class="case-grid">
           <div class="info-box">
             <div class="info-label">📅 Contexto histórico</div>
-            <p>O WannaCry explorou uma vulnerabilidade no sistema Windows chamada <em>EternalBlue</em>, que a Microsoft já havia corrigido — mas muitas instituições não tinham instalado a atualização. O vírus foi atribuído a um grupo ligado à Coreia do Norte. Um pesquisador de segurança britânico descobriu acidentalmente um "botão de pausa" no código do vírus e freou o ataque, mas o dano já estava feito. No Brasil, vários hospitais e órgãos públicos foram afetados naquele mesmo ano e nos seguintes.</p>
+            <p>O WannaCry explorou uma vulnerabilidade no Windows chamada <em>EternalBlue</em>, que a Microsoft já havia corrigido — mas muitas instituições não tinham instalado a atualização. O vírus foi atribuído a um grupo ligado à Coreia do Norte. Um pesquisador britânico descobriu acidentalmente um "botão de pausa" no código e freou o ataque, mas o dano já estava feito. No Brasil, vários hospitais e órgãos públicos foram afetados naquele mesmo ano e nos seguintes.</p>
           </div>
           <div class="info-box">
             <div class="info-label">💸 Impacto real</div>
-            <p>O WannaCry causou um prejuízo estimado em <strong>US$ 4 a 8 bilhões</strong> globalmente. Só o NHS (Sistema de Saúde britânico) teve mais de <strong>80 mil dispositivos infectados</strong>, com cancelamento de 19 mil consultas e cirurgias. O custo de recuperação do NHS foi de cerca de £ 92 milhões. Tudo isso poderia ter sido evitado com uma atualização de sistema que estava disponível <em>dois meses antes</em> do ataque.</p>
+            <p>O WannaCry causou prejuízo estimado em <strong>US$ 4 a 8 bilhões</strong> globalmente. Só o NHS (Sistema de Saúde britânico) teve mais de <strong>80 mil dispositivos infectados</strong>, com cancelamento de 19 mil consultas e cirurgias. O custo de recuperação foi de £ 92 milhões — tudo evitável com uma atualização disponível <em>dois meses antes</em> do ataque.</p>
           </div>
         </div>
         <div class="risk-box">
@@ -676,7 +408,7 @@
           <strong>✓ Como se proteger</strong>
           <ul>
             <li>Mantenha o sistema operacional e os programas <strong>sempre atualizados</strong> — a maioria das atualizações corrige falhas de segurança.</li>
-            <li>Tenha backups "frios": cópias guardadas em dispositivos que ficam <strong>desconectados da internet e da rede local</strong>.</li>
+            <li>Tenha backups "frios": cópias guardadas em dispositivos <strong>desconectados da internet e da rede local</strong>.</li>
             <li>Nunca clique em links ou abra arquivos de e-mails suspeitos — é a principal porta de entrada de vírus.</li>
             <li>Use antivírus atualizado e, em empresas e escolas, consulte o responsável de TI antes de instalar qualquer programa.</li>
           </ul>
@@ -684,7 +416,7 @@
       </div>
     </div>
 
-    <!-- ── CASO 4: COTIDIANO ── -->
+    <!-- CASO 4 -->
     <div class="case-card" id="case4">
       <div class="case-top" style="--case-color:#5cffa8">
         <div class="case-icon" style="--case-color:#5cffa8">📋</div>
@@ -693,27 +425,24 @@
           <div class="case-title">O Trabalho que Sumiu — Acontece todo dia</div>
         </div>
       </div>
-
       <div class="case-summary" style="--case-color:#5cffa8">
         <div class="case-summary-inner">
-          <p style="font-size:14.5px;color:#b8bdd8;margin-bottom:0">Você passou horas — ou a noite toda — escrevendo um trabalho, criando uma apresentação ou editando fotos. O computador travou, a energia caiu, o irmão puxou a tomada, o pen drive deu "erro de leitura" na hora de apresentar. O arquivo corrompeu ou sumiu. <strong>Isso não é azar — é falta de hábito de backup.</strong> Acontece com milhões de pessoas todos os dias.</p>
+          <p>Você passou horas — ou a noite toda — escrevendo um trabalho, criando uma apresentação ou editando fotos. O computador travou, a energia caiu, o irmão puxou a tomada, o pen drive deu "erro de leitura" na hora de apresentar. O arquivo corrompeu ou sumiu. <strong>Isso não é azar — é falta de hábito de backup.</strong> Acontece com milhões de pessoas todos os dias.</p>
         </div>
       </div>
-
       <button class="case-accordion-btn" onclick="toggleCase('case4')">
         <span>Ver contexto completo, impacto e como se proteger</span>
         <span class="arr">▼</span>
       </button>
-
       <div class="case-body" style="--case-color:#5cffa8">
         <div class="case-grid">
           <div class="info-box">
             <div class="info-label">📅 Por que isso acontece tanto?</div>
-            <p>HDDs (discos rígidos mecânicos) têm uma taxa de falha anual de <strong>2 a 5%</strong> — ou seja, a cada 20 a 50 HDs, um falha por ano. Pen drives baratos têm durabilidade muito menor e são feitos para transporte ocasional, não para armazenamento permanente. Além disso, muitos programas só salvam automaticamente a cada 10 minutos (ou nem isso), o que significa que uma queda de energia pode apagar até 10 minutos de trabalho.</p>
+            <p>HDDs (discos rígidos mecânicos) têm taxa de falha anual de <strong>2 a 5%</strong> — a cada 20 a 50 HDs, um falha por ano. Pen drives baratos têm durabilidade muito menor e são feitos para transporte ocasional, não armazenamento permanente. Além disso, muitos programas só salvam automaticamente a cada 10 minutos, o que significa que uma queda de energia pode apagar até 10 minutos de trabalho.</p>
           </div>
           <div class="info-box">
             <div class="info-label">💸 Impacto real (para estudantes)</div>
-            <p>Um trabalho perdido pode significar uma nota zero, refazer horas de esforço, ou perder um prazo de entrega. Em projetos de conclusão de curso ou TCCs, o impacto pode ser ainda maior: semanas de pesquisa e escrita podem desaparecer. Artistas e fotógrafos que perdem arquivos por falha de HD relatam perdas emocionais e financeiras significativas — portfólios inteiros desaparecem.</p>
+            <p>Um trabalho perdido pode significar nota zero, refazer horas de esforço ou perder um prazo. Em TCCs e projetos de conclusão, o impacto pode ser ainda maior: semanas de pesquisa e escrita podem desaparecer. Artistas e fotógrafos que perdem arquivos por falha de HD relatam perdas emocionais e financeiras significativas — portfólios inteiros desaparecem.</p>
           </div>
         </div>
         <div class="risk-box">
@@ -724,8 +453,8 @@
           <strong>✓ Como se proteger</strong>
           <ul>
             <li>Ative o <strong>salvamento automático na nuvem</strong> enquanto trabalha: Google Docs, OneDrive ou Dropbox salvam cada alteração em tempo real.</li>
-            <li>Ative o salvamento automático do programa que você usa — no Word e PowerPoint, defina para salvar a cada 1 ou 2 minutos.</li>
-            <li>Ao terminar um trabalho importante, envie uma cópia para seu e-mail como backup rápido e acessível de qualquer lugar.</li>
+            <li>Ative o salvamento automático do programa — no Word e PowerPoint, defina para salvar a cada 1 ou 2 minutos.</li>
+            <li>Ao terminar um trabalho importante, envie uma cópia para seu e-mail como backup rápido acessível de qualquer lugar.</li>
             <li>Não confie em pen drives baratos como único armazenamento. Use-os para transporte, nunca como repositório principal.</li>
           </ul>
         </div>
@@ -735,197 +464,13 @@
   </div>
 </div>
 
-<!-- ═══════════════════════════════════ EXERCISES ═══════════════════════════════════ -->
-<div class="exercises-section">
-  <div class="container">
-    <div class="section-label">Exercícios Interativos</div>
-    <div class="section-title">Agora é a sua vez</div>
-
-    <!-- progress -->
-    <div class="progress-bar-wrap">
-      <span class="progress-label">Questões respondidas</span>
-      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
-      <span class="progress-count" id="progressCount">0 / 6</span>
-    </div>
-
-    <!-- ══ EXERCÍCIO 1 ══ -->
-    <div class="exercise-card" id="ex1">
-      <div class="exercise-header" onclick="toggleEx('ex1')">
-        <div class="ex-num" style="background:#5c8fff">1</div>
-        <div>
-          <div class="ex-title">O Canal do Influenciador</div>
-        </div>
-        <span class="ex-status" id="ex1-status"></span>
-        <span class="ex-toggle">▼</span>
-      </div>
-      <div class="exercise-body">
-        <div class="scenario-box">
-          <strong>A situação:</strong> Leo é um criador de conteúdo que passou três semanas editando um vídeo especial para comemorar 100 mil inscritos no canal. Ele salvou o arquivo finalizado na área de trabalho do seu notebook antigo. No dia anterior à publicação, o notebook caiu no chão — a tela quebrou e o computador não liga mais. Leo não tem o vídeo em nenhum outro lugar e o canal está parado.
-        </div>
-
-        <!-- Q1: múltipla escolha -->
-        <div class="q-block" id="q-ex1-1">
-          <div class="q-label">
-            Qual foi o principal erro de Leo?
-            <span class="q-badge badge-mc">Múltipla escolha</span>
-          </div>
-          <div class="options-grid">
-            <button class="option-btn" onclick="answerMC('q-ex1-1','w',this)">Ele deveria ter usado um computador mais resistente a quedas.</button>
-            <button class="option-btn" onclick="answerMC('q-ex1-1','c',this)">Ele guardou o arquivo em um único local físico, sem nenhuma cópia de segurança em outro lugar.</button>
-            <button class="option-btn" onclick="answerMC('q-ex1-1','w',this)">Ele errou ao demorar três semanas — trabalhos longos têm mais risco de perda.</button>
-            <button class="option-btn" onclick="answerMC('q-ex1-1','w',this)">O notebook não deveria estar em ambientes onde pudesse cair.</button>
-          </div>
-          <div class="mc-feedback" id="fb-ex1-1-c ok">✓ Correto! Leo confiou apenas no HD interno do notebook — um hardware que pode falhar, cair ou ser furtado a qualquer momento. O tempo investido no trabalho não importa: sem cópia em outro lugar, qualquer falha física apaga tudo.</div>
-          <div class="mc-feedback" id="fb-ex1-1-w err">✗ Não é isso. O problema não foi o equipamento nem o tempo de produção — foi a ausência de qualquer cópia de segurança. Um computador novinho também pode cair ou queimar. <br><button class="retry-btn" onclick="resetMC('q-ex1-1')">Tentar novamente</button></div>
-        </div>
-
-        <hr class="divider">
-
-        <!-- Q2: texto aberto -->
-        <div class="q-block" id="q-ex1-2">
-          <div class="q-label">
-            Se você fosse Leo, o que teria feito de diferente durante a produção do vídeo para evitar essa situação?
-            <span class="q-badge badge-tx">Resposta aberta</span>
-          </div>
-          <p class="open-hint">Explique com suas próprias palavras. Não existe resposta única — o professor vai avaliar.</p>
-          <textarea class="open-textarea" id="ta-ex1-2" placeholder="Escreva sua resposta aqui..."></textarea>
-          <br>
-          <button class="save-btn" id="btn-ex1-2" onclick="saveOpen('ex1-2')">Salvar resposta</button>
-          <div class="ref-answer" id="ref-ex1-2">
-            <button class="ref-toggle" onclick="toggleRef('ref-ex1-2')">
-              💡 Ver resposta de referência <span class="arr2">▼</span>
-            </button>
-            <div class="ref-content">
-              Leo poderia ter ativado o salvamento automático em nuvem (como Google Drive ou OneDrive) enquanto editava, mantendo o progresso salvo a cada alteração. Ao finalizar o vídeo, deveria ter exportado uma cópia para um HD externo ou pen drive, além de manter o arquivo na nuvem. A regra básica é: arquivo importante nunca deve existir em apenas um lugar. Dois locais diferentes (um físico + um na nuvem) já teria salvado o trabalho de Leo.
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-
-    <!-- ══ EXERCÍCIO 2 ══ -->
-    <div class="exercise-card" id="ex2">
-      <div class="exercise-header" onclick="toggleEx('ex2')">
-        <div class="ex-num" style="background:#ffb55c; color:#0d0f1a">2</div>
-        <div>
-          <div class="ex-title">A Receita Secreta da Hamburgueria</div>
-        </div>
-        <span class="ex-status" id="ex2-status"></span>
-        <span class="ex-toggle">▼</span>
-      </div>
-      <div class="exercise-body">
-        <div class="scenario-box">
-          <strong>A situação:</strong> Mariana abriu uma hamburgueria que virou sucesso por causa de um molho especial. Ela guardou a receita detalhada e as planilhas de custos em um pen drive que fica sempre espetado no computador do caixa — usado por todos os funcionários, sem senha. Ontem, um cliente pediu para ver o mapa do ônibus no computador, e hoje o pen drive sumiu do caixa.
-        </div>
-
-        <!-- Q1: múltipla escolha -->
-        <div class="q-block" id="q-ex2-1">
-          <div class="q-label">
-            Quais foram os erros de segurança de Mariana?
-            <span class="q-badge badge-mc">Múltipla escolha</span>
-          </div>
-          <div class="options-grid">
-            <button class="option-btn" onclick="answerMC('q-ex2-1','w',this)">Ela não deveria ter criado uma receita tão valiosa sem patentear antes.</button>
-            <button class="option-btn" onclick="answerMC('q-ex2-1','c',this)">O arquivo estava em um dispositivo pequeno e fácil de roubar, conectado a um computador público sem senha, acessível a qualquer pessoa.</button>
-            <button class="option-btn" onclick="answerMC('q-ex2-1','w',this)">A receita deveria estar em papel — arquivos digitais são sempre mais vulneráveis.</button>
-            <button class="option-btn" onclick="answerMC('q-ex2-1','w',this)">Ela errou em deixar o cliente usar o computador sem supervisão presencial.</button>
-          </div>
-          <div class="mc-feedback" id="fb-ex2-1-c ok">✓ Correto! Dois problemas combinados: (1) pen drive — dispositivo minúsculo e fácil de roubar — permanentemente conectado, e (2) computador sem senha, onde qualquer pessoa podia acessar e copiar os arquivos. Informações confidenciais precisam de proteção de acesso.</div>
-          <div class="mc-feedback" id="fb-ex2-1-w err">✗ O problema não está na patente nem no formato (digital x papel). O risco central era o dispositivo fácil de roubar combinado com um computador sem qualquer proteção de acesso. <br><button class="retry-btn" onclick="resetMC('q-ex2-1')">Tentar novamente</button></div>
-        </div>
-
-        <hr class="divider">
-
-        <!-- Q2: texto aberto -->
-        <div class="q-block" id="q-ex2-2">
-          <div class="q-label">
-            Como Mariana deveria guardar as informações do negócio dela de forma segura? Descreva pelo menos duas medidas que ela poderia adotar.
-            <span class="q-badge badge-tx">Resposta aberta</span>
-          </div>
-          <p class="open-hint">Pense em proteção de acesso, onde guardar o arquivo e quem deveria poder acessar.</p>
-          <textarea class="open-textarea" id="ta-ex2-2" placeholder="Escreva sua resposta aqui..."></textarea>
-          <br>
-          <button class="save-btn" id="btn-ex2-2" onclick="saveOpen('ex2-2')">Salvar resposta</button>
-          <div class="ref-answer" id="ref-ex2-2">
-            <button class="ref-toggle" onclick="toggleRef('ref-ex2-2')">
-              💡 Ver resposta de referência <span class="arr2">▼</span>
-            </button>
-            <div class="ref-content">
-              Mariana deveria: (1) colocar senha forte no computador do caixa, para que só funcionários autorizados consigam acessar; (2) salvar a receita em uma pasta protegida na nuvem (Google Drive, OneDrive) com login exclusivo dela — assim, ninguém acessa sem o e-mail e senha dela; (3) se precisar usar pen drive, guardá-lo em cofre ou armário trancado, nunca deixá-lo conectado permanentemente em computador de acesso público. O princípio é: informação valiosa só pode ser acessada por quem tem autorização explícita.
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-
-    <!-- ══ EXERCÍCIO 3 ══ -->
-    <div class="exercise-card" id="ex3">
-      <div class="exercise-header" onclick="toggleEx('ex3')">
-        <div class="ex-num" style="background:#5cffa8; color:#0d0f1a">3</div>
-        <div>
-          <div class="ex-title">O Trabalho em Grupo de Ciências</div>
-        </div>
-        <span class="ex-status" id="ex3-status"></span>
-        <span class="ex-toggle">▼</span>
-      </div>
-      <div class="exercise-body">
-        <div class="scenario-box">
-          <strong>A situação:</strong> O grupo da Sofia dividiu as tarefas para criar uma apresentação sobre a Amazônia. Júlia fez a introdução e mandou por WhatsApp para Pedro. Pedro editou sua parte, salvou como <em>trabalho_ciencias_final.pptx</em> e mandou por e-mail para o grupo. Na manhã da apresentação, Sofia percebeu que aquela versão não tinha os gráficos que ela mesma tinha feito na véspera. Ninguém sabia qual era a versão certa e atualizada.
-        </div>
-
-        <!-- Q1: múltipla escolha -->
-        <div class="q-block" id="q-ex3-1">
-          <div class="q-label">
-            O que gerou a confusão do grupo?
-            <span class="q-badge badge-mc">Múltipla escolha</span>
-          </div>
-          <div class="options-grid">
-            <button class="option-btn" onclick="answerMC('q-ex3-1','w',this)">Pedro não deveria ter colocado "final" no nome — isso confundiu todo mundo.</button>
-            <button class="option-btn" onclick="answerMC('q-ex3-1','w',this)">Sofia deixou para fazer os gráficos tarde demais, então a culpa foi dela.</button>
-            <button class="option-btn" onclick="answerMC('q-ex3-1','c',this)">Compartilhar cópias por mensagem e e-mail criou várias versões paralelas do mesmo arquivo, sem controle de qual era a mais atual.</button>
-            <button class="option-btn" onclick="answerMC('q-ex3-1','w',this)">O aplicativo de e-mail deve ter corrompido o arquivo durante o envio.</button>
-          </div>
-          <div class="mc-feedback" id="fb-ex3-1-c ok">✓ Correto! Esse é o problema do "versionamento manual": cada vez que alguém salva e manda uma cópia, surgem versões paralelas (final, final_v2, agora_vai). As atualizações de um membro não chegam automaticamente aos outros, e ninguém sabe qual cópia é a mais recente.</div>
-          <div class="mc-feedback" id="fb-ex3-1-w err">✗ O nome do arquivo, o horário ou o e-mail não são o problema central. O método de trabalho é que estava errado: compartilhar cópias por mensagem cria versões que crescem separadas, sem sincronização. <br><button class="retry-btn" onclick="resetMC('q-ex3-1')">Tentar novamente</button></div>
-        </div>
-
-        <hr class="divider">
-
-        <!-- Q2: texto aberto -->
-        <div class="q-block" id="q-ex3-2">
-          <div class="q-label">
-            Você já passou por uma situação parecida de confusão com versões de arquivo em um trabalho em grupo? Se sim, descreva o que aconteceu. Se não, explique como você organizaria um trabalho em grupo para evitar esse problema.
-            <span class="q-badge badge-tx">Resposta aberta</span>
-          </div>
-          <p class="open-hint">Conecte a experiência pessoal (ou a ideia) com as soluções que você aprendeu nessa aula.</p>
-          <textarea class="open-textarea" id="ta-ex3-2" placeholder="Escreva sua resposta aqui..."></textarea>
-          <br>
-          <button class="save-btn" id="btn-ex3-2" onclick="saveOpen('ex3-2')">Salvar resposta</button>
-          <div class="ref-answer" id="ref-ex3-2">
-            <button class="ref-toggle" onclick="toggleRef('ref-ex3-2')">
-              💡 Ver resposta de referência <span class="arr2">▼</span>
-            </button>
-            <div class="ref-content">
-              A solução ideal é usar uma plataforma de edição colaborativa em nuvem, como o Google Slides ou o Microsoft PowerPoint Online. Com essas ferramentas, existe apenas um arquivo central na internet — todos editam o mesmo documento ao mesmo tempo, as alterações são salvas automaticamente em tempo real, e o histórico de versões fica gravado automaticamente. Se alguém deletar algo sem querer, é possível recuperar. Não há versões paralelas: há uma única verdade. Nenhum arquivo precisa ser mandado por e-mail ou WhatsApp.
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-
-  </div>
-</div>
-
-<!-- ═══════════════════════════════════ FORMS ═══════════════════════════════════ -->
+<!-- ═══════════ FORMULÁRIO ═══════════ -->
 <div class="forms-section">
   <div class="container">
     <div class="section-label">Envio de Respostas</div>
     <div class="section-title">Formulário oficial</div>
     <p class="forms-intro">
-      Após praticar nos exercícios acima, preencha o formulário abaixo para enviar suas respostas oficialmente. Elas serão registradas automaticamente para o professor.
+      Após estudar os casos acima, preencha o formulário abaixo para enviar suas respostas ao professor. As respostas são registradas automaticamente.
     </p>
     <div class="forms-wrapper">
       <iframe
@@ -942,104 +487,9 @@
 </footer>
 
 <script>
-  // ── state ──
-  const answered = {};   // qId → true quando respondeu certo (MC) ou salvou (open)
-  const TOTAL = 6;
-
-  function updateProgress() {
-    const n = Object.keys(answered).length;
-    document.getElementById('progressCount').textContent = n + ' / ' + TOTAL;
-    document.getElementById('progressFill').style.width = (n / TOTAL * 100) + '%';
-
-    // update exercise status badges
-    ['ex1','ex2','ex3'].forEach(exId => {
-      const keys = Object.keys(answered).filter(k => k.startsWith(exId + '-'));
-      const el = document.getElementById(exId + '-status');
-      if (keys.length === 2) el.textContent = '✓ Concluído';
-      else if (keys.length === 1) el.textContent = '· Em andamento';
-      else el.textContent = '';
-    });
-  }
-
-  // ── case accordion ──
   function toggleCase(id) {
-    const card = document.getElementById(id);
-    card.classList.toggle('case-open');
+    document.getElementById(id).classList.toggle('case-open');
   }
-
-  // ── exercise accordion ──
-  function toggleEx(id) {
-    const card = document.getElementById(id);
-    card.classList.toggle('ex-open');
-  }
-
-  // ── multiple choice ──
-  function answerMC(qId, type, btn) {
-    const block = document.getElementById(qId);
-    const btns = block.querySelectorAll('.option-btn');
-    const exId = qId.replace('q-','').replace(/-\d$/,''); // e.g. ex1
-    const qNum = qId.slice(-1); // last char
-    const answerId = exId + '-' + qNum;
-
-    btns.forEach(b => b.disabled = true);
-
-    const fbC = document.getElementById('fb-' + qId.replace('q-','') + '-c');
-    const fbW = document.getElementById('fb-' + qId.replace('q-','') + '-w');
-
-    if (type === 'c') {
-      btn.classList.add('correct');
-      if (fbC) { fbC.classList.add('ok','show'); }
-      if (!answered[answerId]) { answered[answerId] = true; updateProgress(); }
-    } else {
-      btn.classList.add('wrong');
-      if (fbW) { fbW.classList.add('err','show'); }
-      // re-enable others for retry
-      setTimeout(() => btns.forEach(b => { if (!b.classList.contains('wrong')) b.disabled = false; }), 200);
-    }
-  }
-
-  function resetMC(qId) {
-    const block = document.getElementById(qId);
-    block.querySelectorAll('.option-btn').forEach(b => {
-      b.disabled = false;
-      b.classList.remove('correct','wrong');
-    });
-    block.querySelectorAll('.mc-feedback').forEach(f => f.classList.remove('show'));
-  }
-
-  // ── open text ──
-  function saveOpen(key) {
-    const ta = document.getElementById('ta-' + key);
-    const btn = document.getElementById('btn-' + key);
-    const ref = document.getElementById('ref-' + key);
-
-    if (!ta.value.trim()) {
-      ta.style.borderColor = 'var(--accent)';
-      setTimeout(() => ta.style.borderColor = '', 1200);
-      return;
-    }
-
-    btn.textContent = '✓ Resposta salva';
-    btn.classList.add('saved');
-    btn.disabled = true;
-    ta.disabled = true;
-
-    if (ref) ref.classList.add('show');
-
-    const exId = key.replace(/-\d$/,'');
-    const qNum = key.slice(-1);
-    const answerId = exId + '-q' + qNum;
-    if (!answered[answerId]) { answered[answerId] = true; updateProgress(); }
-  }
-
-  // ── reference answer toggle ──
-  function toggleRef(id) {
-    const el = document.getElementById(id);
-    el.classList.toggle('ref-open');
-  }
-
-  // open first exercise by default
-  toggleEx('ex1');
 </script>
 </body>
 </html>
